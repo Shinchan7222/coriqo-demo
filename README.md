@@ -4,6 +4,10 @@ Trial prototype built for **Coriqo** — AI trust infrastructure: *prove what yo
 
 By Aryan Singh Bhati.
 
+## Demo
+
+[Watch the 30-second demo](https://github.com/Shinchan7222/coriqo-demo/blob/main/coriqo-demo.mp4) — an agent session being logged, verification passing, then a tampered entry being caught.
+
 ## What it does
 
 Every step an AI agent takes is appended to a **hash-chained log**:
